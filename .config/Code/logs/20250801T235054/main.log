@@ -1,0 +1,8 @@
+2025-08-01 23:50:54.484 [info] update#setState idle
+2025-08-01 23:51:24.454 [info] update#setState checking for updates
+2025-08-01 23:51:24.523 [info] update#setState available for download
+2025-08-02 00:03:46.869 [info] Extension host with pid 1706420 exited with code: 0, signal: unknown.
+2025-08-02 00:03:46.902 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 1706402]: crashed with code 15 and reason 'killed'
+2025-08-02 00:20:02.743 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 1737326]: crashed with code 15 and reason 'killed'
+2025-08-02 00:20:02.753 [info] Extension host with pid 1737336 exited with code: 0, signal: unknown.
+2025-08-02 00:26:28.104 [info] Extension host with pid 1778065 exited with code: 0, signal: unknown.

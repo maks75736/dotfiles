@@ -1,0 +1,15 @@
+2025-08-07 16:39:35.517 [info] [2025-08-07 13:39:35.496] [        197ms] [/home/madarog/venv/petrycha] git rev-parse --show-toplevel • FAILED
+2025-08-07 16:39:35.517 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-08-07 16:39:35.517 [info] [2025-08-07 13:39:35.516] [          5ms] [/home/madarog/venv] git rev-parse --show-toplevel • FAILED
+2025-08-07 16:39:35.517 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+2025-08-07 16:47:40.889 [info] [2025-08-07 13:47:40.889] [          5ms] [/home/madarog/petrycha] git rev-parse --show-toplevel • FAILED
+2025-08-07 16:47:40.889 [info] 
+Error: fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+

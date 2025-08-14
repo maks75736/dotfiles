@@ -1,0 +1,16 @@
+2025-08-07 16:39:35.749 [info] GitLens v17.3.3 activating in Visual Studio Code (1.101.2) on the desktop; language='en', logLevel='warn', defaultDateLocale='null' (f3a8b66e79e0ead88458338927debc022ac97b79420686e7a6065ef2a0027f18|402b1a2d-7946-41d3-9478-eecd151c8b971754573973167)
+To enable debug logging, set `"gitlens.outputLevel": "debug"` or run "GitLens: Enable Debug Logging" from the Command Palette
+[2025-08-07 13:39:35.496] Warning(/usr/bin/git -c core.quotepath=false -c color.ui=false rev-parse --show-toplevel): fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+[2025-08-07 13:39:35.496] [GIT          ] [/home/madarog/venv/petrycha] git rev-parse --show-toplevel • not a git repository (or any parent up to mount point /) • Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set). [197ms]
+[2025-08-07 13:39:35.516] Warning(/usr/bin/git -c core.quotepath=false -c color.ui=false rev-parse --show-toplevel): fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+[2025-08-07 13:39:35.516] [GIT          ] [/home/madarog/venv] git rev-parse --show-toplevel • not a git repository (or any parent up to mount point /) • Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set). [5ms]
+
+2025-08-07 16:47:41.389 [info] [2025-08-07 13:47:40.889] Warning(/usr/bin/git -c core.quotepath=false -c color.ui=false rev-parse --show-toplevel): fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+[2025-08-07 13:47:40.889] [GIT          ] [/home/madarog/petrycha] git rev-parse --show-toplevel • not a git repository (or any parent up to mount point /) • Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set). [5ms]
+

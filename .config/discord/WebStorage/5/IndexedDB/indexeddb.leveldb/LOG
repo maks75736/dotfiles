@@ -1,0 +1,3 @@
+2025/06/27-19:05:35.016 e8e6 Creating DB /home/madarog/.config/discord/WebStorage/5/IndexedDB/indexeddb.leveldb since it was missing.
+2025/06/27-19:05:35.035 e8e6 Reusing MANIFEST /home/madarog/.config/discord/WebStorage/5/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/06/27-19:05:35.068 e91f Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

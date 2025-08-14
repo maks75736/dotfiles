@@ -1,0 +1,24 @@
+2025/08/14-19:09:26.632 2da0b6 Reusing MANIFEST /home/madarog/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/08/14-19:09:26.635 2da0b6 Recovering log #5056
+2025/08/14-19:09:26.635 2da0b6 Reusing old log /home/madarog/.config/discord/Local Storage/leveldb/005056.log 
+2025/08/14-19:10:27.208 2da0b6 Level-0 table #5060: started
+2025/08/14-19:10:27.224 2da0b6 Level-0 table #5060: 31258 bytes OK
+2025/08/14-19:10:27.233 2da0b6 Delete type=0 #5056
+2025/08/14-19:15:38.353 2da0b7 Level-0 table #5062: started
+2025/08/14-19:15:38.380 2da0b7 Level-0 table #5062: 1612820 bytes OK
+2025/08/14-19:15:38.389 2da0b7 Delete type=0 #5059
+2025/08/14-19:15:38.390 2da0b7 Compacting 4@0 + 1@1 files
+2025/08/14-19:15:38.415 2da0b7 Generated table #5063@0: 186 keys, 1634770 bytes
+2025/08/14-19:15:38.415 2da0b7 Compacted 4@0 + 1@1 files => 1634770 bytes
+2025/08/14-19:15:38.423 2da0b7 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/14-19:15:38.423 2da0b7 Delete type=2 #5053
+2025/08/14-19:15:38.423 2da0b7 Delete type=2 #5055
+2025/08/14-19:15:38.423 2da0b7 Delete type=2 #5062
+2025/08/14-19:15:38.423 2da0b7 Delete type=2 #5060
+2025/08/14-19:15:38.423 2da0b7 Delete type=2 #5057
+2025/08/14-19:20:27.208 2da0b6 Level-0 table #5065: started
+2025/08/14-19:20:27.224 2da0b6 Level-0 table #5065: 67439 bytes OK
+2025/08/14-19:20:27.233 2da0b6 Delete type=0 #5061
+2025/08/14-19:33:27.208 2da0b6 Level-0 table #5067: started
+2025/08/14-19:33:27.224 2da0b6 Level-0 table #5067: 40235 bytes OK
+2025/08/14-19:33:27.232 2da0b6 Delete type=0 #5064

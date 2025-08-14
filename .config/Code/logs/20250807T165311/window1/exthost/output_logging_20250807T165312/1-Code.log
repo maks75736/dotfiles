@@ -1,0 +1,32 @@
+[Running] python -u "/home/madarog/venv/2.py"
+Traceback (most recent call last):
+  File "/home/madarog/venv/2.py", line 4, in <module>
+    import pygame
+ModuleNotFoundError: No module named 'pygame'
+
+[Done] exited with code=1 in 0.027 seconds
+
+[Running] python -u "/home/madarog/petrycha/2.py"
+Traceback (most recent call last):
+  File "/home/madarog/petrycha/2.py", line 4, in <module>
+    import pygame
+ModuleNotFoundError: No module named 'pygame'
+
+[Done] exited with code=1 in 0.029 seconds
+
+[Running] python -u "/home/madarog/venv/2.py"
+Traceback (most recent call last):
+  File "/home/madarog/venv/2.py", line 4, in <module>
+    import pygame
+ModuleNotFoundError: No module named 'pygame'
+
+[Done] exited with code=1 in 0.027 seconds
+
+[Running] python -u "/home/madarog/venv/2.py"
+Traceback (most recent call last):
+  File "/home/madarog/venv/2.py", line 4, in <module>
+    import pygame
+ModuleNotFoundError: No module named 'pygame'
+
+[Done] exited with code=1 in 0.032 seconds
+

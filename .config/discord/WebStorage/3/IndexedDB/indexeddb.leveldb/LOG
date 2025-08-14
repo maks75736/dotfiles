@@ -1,0 +1,13 @@
+2025/06/29-21:16:57.758 8c373 Reusing MANIFEST /home/madarog/.config/discord/WebStorage/3/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/06/29-21:16:57.759 8c373 Recovering log #7
+2025/06/29-21:16:57.759 8c373 Reusing old log /home/madarog/.config/discord/WebStorage/3/IndexedDB/indexeddb.leveldb/000007.log 
+2025/06/29-21:16:57.794 8c394 Level-0 table #11: started
+2025/06/29-21:16:57.801 8c394 Level-0 table #11: 1393 bytes OK
+2025/06/29-21:16:57.809 8c394 Delete type=0 #7
+2025/06/29-21:16:57.809 8c374 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at '\x00\x05\x00\x00\x05' @ 173 : 1
+2025/06/29-21:16:57.809 8c374 Compacting 1@0 + 1@1 files
+2025/06/29-21:16:57.816 8c374 Generated table #12@0: 75 keys, 1386 bytes
+2025/06/29-21:16:57.816 8c374 Compacted 1@0 + 1@1 files => 1386 bytes
+2025/06/29-21:16:57.824 8c374 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/06/29-21:16:57.824 8c374 Delete type=2 #11
+2025/06/29-21:16:57.824 8c374 Manual compaction at level-0 from '\x00\x05\x00\x00\x05' @ 173 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,105 @@
+/**
+ * @name LunarCord (HyprLuna theme)
+ * @description A dark, minimaldiscord theme with Material You colors.
+ * @author Nixev
+ * @version 2.0.0
+ * @invite nAHD9keWr
+ * @website https://hyprluna.vercel.app
+*/
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+
+/* color options */
+:root {
+    --colors: on; /* turn off to use discord default colors */
+
+    /* text colors */
+    --text-0: #121318; /* text on colored elements */
+    --text-1: #e3e2e9; /* default text on colored elements */
+    --text-2: #e7e6ed; /* headings and important text */
+    --text-3: #c5c6d0; /* normal text */
+    --text-4: #95969f; /* icon buttons and channels */
+    --text-5: #63646d; /* muted channels/chats and timestamps */
+
+    /* background and dark colors */
+    --bg-1: #0a0b10; /* dark buttons when clicked */
+    --bg-2: #1b1c21; /* dark buttons */
+    --bg-3: #222328; /* spacing, secondary elements */
+    --bg-4: #121318; /* main background color */
+    --hover: #2c2d33; /* channels and buttons when hovered */
+    --active: #37383e; /* channels and buttons when clicked or selected */
+    --active-2: #121318; /* extra state for transparent buttons */
+    --message-hover: #45464f; /* messages when hovered */
+
+    /* accent colors */
+    --accent-1: #b4c5ff; /* links and other accent text */
+    --accent-2: #516298; /* small accent elements */
+    --accent-3: #c1c5dd; /* accent buttons */
+    --accent-4: #5f6478; /* accent buttons when hovered */
+    --accent-5: #e2bbdb; /* accent buttons when clicked */
+    --accent-new: #ffb4ab; /* stuff that's normally red like mute/deafen buttons */
+    --mention: linear-gradient(
+        to right,
+        color-mix(in hsl, #516298, transparent 70%) 60%,
+        transparent
+    ); /* background of messages that mention you */
+    --mention-hover: linear-gradient(
+        to right,
+        color-mix(in hsl, #516298, transparent 75%) 60%,
+        transparent
+    ); /* background of messages that mention you when hovered */
+    --reply: linear-gradient(
+        to right,
+        color-mix(in hsl, #7a5a77, transparent 70%) 60%,
+        transparent
+    ); /* background of messages that reply to you */
+    --reply-hover: linear-gradient(
+        to right,
+        color-mix(in hsl, #7a5a77, transparent 75%) 60%,
+        transparent
+    ); /* background of messages that reply to you when hovered */
+
+    /* status indicator colors */
+    --online: #b4c5ff; /* change to #43a25a for default */
+    --dnd: #ffb4ab; /* change to #d83a42 for default */
+    --idle: #e2bbdb; /* change to #ca9654 for default */
+    --streaming: #c1c5dd; /* change to #593695 for default */
+    --offline: #95969f; /* change to #83838b for default offline color */
+
+    /* border colors */
+    --border-light: #2c2d33; /* light border color */
+    --border: #37383e; /* normal border color */
+    --button-border: #2c2d33; /* neutral border color of buttons */
+
+    /* base colors */
+    --red-1: #ffb4ab;
+    --red-2: #c32220;
+    --red-3: #580003;
+    --red-4: #ffffff;
+    --red-5: #ffb4ab;
+
+    --green-1: #b4c5ff;
+    --green-2: #516298;
+    --green-3: #102457;
+    --green-4: #ffffff;
+    --green-5: #b4c5ff;
+
+    --blue-1: #b4c5ff;
+    --blue-2: #516298;
+    --blue-3: #102457;
+    --blue-4: #ffffff;
+    --blue-5: #b4c5ff;
+
+    --yellow-1: #e2bbdb;
+    --yellow-2: #7a5a77;
+    --yellow-3: #391e37;
+    --yellow-4: #ffffff;
+    --yellow-5: #e2bbdb;
+
+    --purple-1: #c1c5dd;
+    --purple-2: #5f6478;
+    --purple-3: #222739;
+    --purple-4: #ffffff;
+    --purple-5: #c1c5dd;
+}

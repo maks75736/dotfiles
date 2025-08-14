@@ -1,0 +1,21 @@
+2025-06-25 16:21:38.143 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vsliveshare.vsliveshare' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-06-25 16:21:38.154 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.gather' wants API proposal 'notebookCellExecutionState' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-06-25 16:21:38.154 [warning] Via 'product.json#extensionEnabledApiProposals' extension 'ms-python.vscode-pylance' wants API proposal 'mcpConfigurationProvider' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2025-06-25 16:21:38.331 [info] Started local extension host with pid 13487.
+2025-06-25 16:21:38.349 [info] Started initializing default profile extensions in extensions installation folder. file:///home/madarog/.vscode/extensions
+2025-06-25 16:21:38.391 [error] Error: Unable to read file '/home/madarog/.vscode/extensions/hyprluna.hyprluna-theme-1.0.2/package.json' (Error: Unable to resolve nonexistent file '/home/madarog/.vscode/extensions/hyprluna.hyprluna-theme-1.0.2/package.json')
+    at jvt.G (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3311:65456)
+    at jvt.F (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3311:65281)
+    at async jvt.D (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3311:64648)
+    at async hTe.u (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3317:23699)
+    at async hTe.scanExtension (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3317:22201)
+    at async Promise.all (index 1)
+    at async hTe.r (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3317:20624)
+    at async nyt.scanAllUserExtensions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3317:13468)
+    at async vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3317:15412
+    at async nyt.scanUserExtensions (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:3317:13129)
+2025-06-25 16:21:38.410 [info] ComputeTargetPlatform: linux-x64
+2025-06-25 16:21:38.420 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/madarog/.vscode/extensions
+2025-06-25 16:21:38.513 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-06-25 16:21:38.692 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-06-25 16:21:41.231 [info] [perf] Render performance baseline is 20ms

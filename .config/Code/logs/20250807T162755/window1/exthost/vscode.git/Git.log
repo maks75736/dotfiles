@@ -1,0 +1,41 @@
+2025-08-07 16:27:56.346 [info] [main] Log level: Info
+2025-08-07 16:27:56.346 [info] [main] Validating found git in: "git"
+2025-08-07 16:27:56.346 [info] [main] Using git "2.50.1" from "git"
+2025-08-07 16:27:56.346 [info] [Model][doInitialScan] Initial repository scan started
+2025-08-07 16:27:56.347 [info] > git rev-parse --show-toplevel [4ms]
+2025-08-07 16:27:56.347 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:27:56.347 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-08-07 16:27:56.347 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:27:56.347 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:27:56.373 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:27:56.373 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:27:56.904 [info] > git rev-parse --show-toplevel [262ms]
+2025-08-07 16:27:56.904 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:27:56.958 [info] > git rev-parse --show-toplevel [29ms]
+2025-08-07 16:27:56.958 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:27:58.198 [info] > git rev-parse --show-toplevel [0ms]
+2025-08-07 16:27:58.198 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:29:00.920 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:29:00.920 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:30:12.010 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:30:12.010 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:33:28.427 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:33:28.427 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:33:36.841 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:33:36.841 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:33:38.591 [info] > git rev-parse --show-toplevel [2ms]
+2025-08-07 16:33:38.591 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2025-08-07 16:34:31.105 [info] > git rev-parse --show-toplevel [1ms]
+2025-08-07 16:34:31.105 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).

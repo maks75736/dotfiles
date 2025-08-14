@@ -1,0 +1,46 @@
+2025-08-07 16:53:13.458 [info] Native locator: Refresh started
+2025-08-07 16:53:13.458 [info] Native locator: Refresh started
+2025-08-07 16:53:13.458 [info] > pyenv which python
+2025-08-07 16:53:13.458 [info] cwd: .
+2025-08-07 16:53:13.557 [info] Poetry environment manager found at: /usr/bin/poetry
+2025-08-07 16:53:14.177 [info] Python interpreter path: ~/venv/bin/python
+2025-08-07 16:53:14.261 [info] Native locator: Refresh finished in 1095 ms
+2025-08-07 16:53:15.464 [info] Starting Pylance language server.
+2025-08-07 16:53:32.611 [info] Native locator: Refresh started
+2025-08-07 16:53:32.613 [info] Poetry environment manager found at: /usr/bin/poetry
+2025-08-07 16:53:32.788 [info] Active interpreter [/home/madarog/venv/petrycha]:  /home/madarog/venv/bin/python
+2025-08-07 16:53:32.788 [info] Native locator: Refresh finished in 177 ms
+2025-08-07 16:53:32.789 [info] Discover tests for workspace name: petrycha - uri: /home/madarog/venv/petrycha
+2025-08-07 16:53:36.800 [info] Selected workspace /home/madarog/venv/petrycha for creating virtual environment.
+2025-08-07 16:53:36.801 [info] Native locator: Refresh started
+2025-08-07 16:53:36.804 [info] Poetry environment manager found at: /usr/bin/poetry
+2025-08-07 16:53:36.980 [info] Native locator: Refresh finished in 179 ms
+2025-08-07 16:54:04.583 [info] Selected interpreter /bin/python for creating virtual environment.
+2025-08-07 16:54:04.610 [info] Running Env creation script:  [
+  '/bin/python',
+  '/home/madarog/.vscode/extensions/ms-python.python-2025.10.1-linux-x64/python_files/create_venv.py',
+  '--git-ignore'
+]
+2025-08-07 16:54:04.610 [info] > /bin/python ~/.vscode/extensions/ms-python.python-2025.10.1-linux-x64/python_files/create_venv.py --git-ignore
+2025-08-07 16:54:04.610 [info] cwd: .
+2025-08-07 16:54:04.707 [info] Running: /bin/python -m venv .venv
+2025-08-07 16:54:06.062 [info] CREATED_VENV:/home/madarog/venv/petrycha/.venv/bin/python
+CREATE_VENV.UPGRADING_PIP
+Running: /home/madarog/venv/petrycha/.venv/bin/python -m pip install --upgrade pip
+2025-08-07 16:54:06.246 [info] Requirement already satisfied: pip in ./.venv/lib/python3.13/site-packages (25.1.1)
+2025-08-07 16:54:06.407 [info] Collecting pip
+2025-08-07 16:54:06.408 [info]   Using cached pip-25.2-py3-none-any.whl.metadata (4.7 kB)
+2025-08-07 16:54:06.410 [info] Using cached pip-25.2-py3-none-any.whl (1.8 MB)
+2025-08-07 16:54:06.420 [info] Installing collected packages: pip
+  Attempting uninstall: pip
+2025-08-07 16:54:06.421 [info]     Found existing installation: pip 25.1.1
+2025-08-07 16:54:06.434 [info]     Uninstalling pip-25.1.1:
+2025-08-07 16:54:06.437 [info]       Successfully uninstalled pip-25.1.1
+2025-08-07 16:54:06.886 [info] Successfully installed pip-25.2
+2025-08-07 16:54:07.068 [info] CREATE_VENV.UPGRADED_PIP
+2025-08-07 16:54:07.086 [info] Active interpreter [/home/madarog/venv/petrycha]:  /home/madarog/venv/petrycha/.venv/bin/python
+2025-08-07 16:54:07.088 [info] Discover tests for workspace name: petrycha - uri: /home/madarog/venv/petrycha
+2025-08-07 16:54:07.088 [info] Python interpreter path: ./.venv/bin/python
+2025-08-07 16:54:39.351 [info] CreateEnv Trigger - Workspace not found for /home/madarog/venv/2.py
+2025-08-07 16:54:39.456 [info] Send text to terminal: source /home/madarog/venv/petrycha/.venv/bin/activate
+2025-08-07 16:54:39.957 [info] Send text to terminal: /home/madarog/venv/petrycha/.venv/bin/python /home/madarog/venv/2.py

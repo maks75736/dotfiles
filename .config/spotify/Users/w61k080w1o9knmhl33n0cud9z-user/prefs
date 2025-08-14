@@ -1,0 +1,4 @@
+audio.play_bitrate_non_metered_migrated=true
+connect.dial_devices="[{\"address\":\"192.168.1.109\",\"app_state\":\"INSTALLABLE\",\"created_timestamp\":1751056492,\"device_id\":\"ad7d5015-4a43-485c-b3e9-d8bf05c7bb33\",\"dial_location_url\":\"http://192.168.1.112:1388/\",\"display_name\":\"[LG] webOS TV UR78006LK\",\"last_seen\":1752614147,\"manufacturer\":\"LG\",\"model_name\":\"55UR78006LK\",\"product_cap\":\"\",\"public_ip\":\"31.128.185.47\",\"wol\":{\"all_interfaces\":false,\"delay_ms\":250,\"mac\":\"44274539339a\",\"port\":9,\"retries\":480}}]"
+connect.mdns_devices="[]"
+app.player.volume=33824

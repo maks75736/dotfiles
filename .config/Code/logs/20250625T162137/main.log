@@ -1,0 +1,3 @@
+2025-06-25 16:21:37.553 [info] update#setState idle
+2025-06-25 16:21:48.232 [info] Extension host with pid 13487 exited with code: 0, signal: unknown.
+2025-06-25 16:21:48.271 [error] [UtilityProcess id: 1, type: fileWatcher, pid: 13469]: crashed with code 15 and reason 'killed'

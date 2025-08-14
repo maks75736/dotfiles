@@ -1,0 +1,14 @@
+{
+  "environment": {
+    "executable": "/home/madarog/venv/bin/python",
+    "prefix": "/home/madarog/venv",
+    "version": "3.13.5.final.0",
+    "is64Bit": true,
+    "symlinks": [
+      "/home/madarog/venv/bin/python",
+      "/home/madarog/venv/bin/python3",
+      "/home/madarog/venv/bin/python3.13"
+    ]
+  },
+  "symlinks": []
+}

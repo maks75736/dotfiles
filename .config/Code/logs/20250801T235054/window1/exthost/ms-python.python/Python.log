@@ -1,0 +1,28 @@
+2025-08-01 23:55:31.190 [info] Native locator: Refresh started
+2025-08-01 23:55:31.221 [info] Native locator: Refresh started
+2025-08-01 23:55:31.229 [info] Poetry environment manager found at: /usr/bin/poetry
+2025-08-01 23:55:31.406 [info] Native locator: Refresh finished in 214 ms
+2025-08-01 23:55:31.420 [info] Python interpreter path: /bin/python
+2025-08-01 23:55:33.866 [info] Starting Pylance language server.
+2025-08-02 00:04:10.920 [info] Native locator: Refresh started
+2025-08-02 00:04:10.920 [info] Native locator: Refresh started
+2025-08-02 00:04:10.921 [info] Native locator: Refresh started
+2025-08-02 00:04:10.925 [info] Poetry environment manager found at: /usr/bin/poetry
+2025-08-02 00:04:11.381 [info] Python interpreter path: /bin/python
+2025-08-02 00:04:11.384 [info] Native locator: Refresh finished in 514 ms
+2025-08-02 00:04:11.391 [info] > pyenv which python
+2025-08-02 00:04:11.391 [info] cwd: .
+2025-08-02 00:04:12.700 [info] Starting Pylance language server.
+2025-08-02 00:08:09.169 [info] Python interpreter path: /usr/bin/python
+2025-08-02 00:08:09.376 [info] Discover tests for workspace name: petrycha - uri: /home/madarog/petrycha/2.py
+2025-08-02 00:14:06.942 [info] Discover tests for workspace name: petrycha - uri: /home/madarog/petrycha/2.py
+2025-08-02 00:20:11.212 [info] Native locator: Refresh started
+2025-08-02 00:20:11.212 [info] Native locator: Refresh started
+2025-08-02 00:20:11.214 [info] Poetry environment manager found at: /usr/bin/poetry
+2025-08-02 00:20:11.226 [info] Native locator: Refresh started
+2025-08-02 00:20:11.340 [info] Python interpreter path: /bin/python
+2025-08-02 00:20:11.386 [info] Native locator: Refresh finished in 226 ms
+2025-08-02 00:20:11.392 [info] > pyenv which python
+2025-08-02 00:20:11.392 [info] cwd: .
+2025-08-02 00:20:12.193 [info] Starting Pylance language server.
+2025-08-02 00:20:40.442 [info] Python interpreter path: /usr/bin/python

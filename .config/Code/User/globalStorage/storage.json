@@ -1,0 +1,78 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "f3a8b66e79e0ead88458338927debc022ac97b79420686e7a6065ef2a0027f18",
+    "telemetry.devDeviceId": "25a52379-2bcb-4835-a692-938808a2d03a",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/madarog/venv/petrycha"
+            }
+        ],
+        "emptyWindows": []
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/madarog/petrycha": "__default__profile__",
+            "file:///home/madarog/venv/petrycha": "__default__profile__"
+        },
+        "emptyWindows": {}
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#282c34",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#282c34",
+            "editorBackground": "#282c34",
+            "titleBarBackground": "#21252b",
+            "activityBarBackground": "#21252b",
+            "sideBarBackground": "#21252b",
+            "statusBarBackground": "#21252b",
+            "statusBarNoFolderBackground": "#21252b"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 0,
+            "auxiliarySideBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/madarog/venv/petrycha",
+            "backupPath": "/home/madarog/.config/Code/Backups/c31b66630a9e2157aeed8a2ed6951baf",
+            "uiState": {
+                "mode": 1,
+                "x": 10,
+                "y": 52,
+                "width": 1900,
+                "height": 1018
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 300,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "66aa4e6b28694d707ff65b10e9050731": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                },
+                "5410d2b0653db3aaae72203c1c461580": {
+                    "sideBarVisible": false,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

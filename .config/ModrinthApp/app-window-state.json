@@ -1,0 +1,26 @@
+{
+  "signin": {
+    "width": 940,
+    "height": 499,
+    "x": 10,
+    "y": 571,
+    "prev_x": 10,
+    "prev_y": 571,
+    "maximized": false,
+    "visible": true,
+    "decorated": true,
+    "fullscreen": false
+  },
+  "main": {
+    "width": 940,
+    "height": 1018,
+    "x": 970,
+    "y": 52,
+    "prev_x": 970,
+    "prev_y": 52,
+    "maximized": false,
+    "visible": true,
+    "decorated": false,
+    "fullscreen": false
+  }
+}

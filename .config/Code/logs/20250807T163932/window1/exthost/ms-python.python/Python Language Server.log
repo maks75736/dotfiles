@@ -1,0 +1,34 @@
+2025-08-07 16:39:35.682 [info] (Client) Pylance client (2025.7.1) started with python extension (2025.10.1)
+2025-08-07 16:39:36.359 [info] (32490) Server root directory: file:///home/madarog/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist
+2025-08-07 16:39:36.359 [info] (32490) Pylance language server 2025.7.1 (pyright version 1.1.403, commit 8b02aa84) starting
+2025-08-07 16:39:36.373 [info] (32490) Starting service instance "petrycha" for workspace "/home/madarog/venv/petrycha"
+2025-08-07 16:39:36.410 [info] (32490) Starting Mcp server id:3153 ...
+2025-08-07 16:39:36.433 [info] (32490) Setting environmentName for service "petrycha": "3.13.5 (global)"
+2025-08-07 16:39:36.433 [info] (32490) Setting pythonPath for service "petrycha": "/usr/bin/python"
+2025-08-07 16:39:36.434 [info] (32490) No include entries specified; assuming /home/madarog/venv/petrycha
+2025-08-07 16:39:36.434 [info] (32490) Auto-excluding **/node_modules
+2025-08-07 16:39:36.434 [info] (32490) Auto-excluding **/__pycache__
+2025-08-07 16:39:36.434 [info] (32490) Auto-excluding **/.*
+2025-08-07 16:39:36.451 [info] (32490) Assuming Python version 3.13.5.final.0
+2025-08-07 16:39:36.485 [info] (32490) Found 1 source file
+2025-08-07 16:39:36.487 [info] (32490) Settings have not changed. Skipping update.
+2025-08-07 16:39:36.937 [info] (32490) BG: Priority queue background worker(2) root directory: file:///home/madarog/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist
+2025-08-07 16:39:36.938 [info] (32490) BG: Priority queue background worker(2) started
+2025-08-07 16:39:37.018 [info] (32490) BG: Indexer background runner(3) root directory: file:///home/madarog/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist (index)
+2025-08-07 16:39:37.019 [info] (32490) BG: Indexing(3) started
+2025-08-07 16:39:37.285 [info] (32490) BG: scanned(3) 136 files over 1 exec env
+2025-08-07 16:39:37.400 [info] (32490) BG: indexed(3) 136 files over 1 exec env
+2025-08-07 16:39:37.422 [info] (32490) BG: Indexing finished(3).
+2025-08-07 16:52:51.593 [info] (32490) Setting environmentName for service "petrycha": "3.13.5 (venv venv)"
+2025-08-07 16:52:51.593 [info] (32490) Setting pythonPath for service "petrycha": "/home/madarog/venv/bin/python"
+2025-08-07 16:52:51.593 [info] (32490) No include entries specified; assuming /home/madarog/venv/petrycha
+2025-08-07 16:52:51.593 [info] (32490) Auto-excluding **/node_modules
+2025-08-07 16:52:51.593 [info] (32490) Auto-excluding **/__pycache__
+2025-08-07 16:52:51.593 [info] (32490) Auto-excluding **/.*
+2025-08-07 16:52:51.610 [info] (32490) Assuming Python version 3.13.5.final.0
+2025-08-07 16:52:51.641 [info] (32490) Found 1 source file
+2025-08-07 16:52:52.157 [info] (32490) BG: Indexer background runner(4) root directory: file:///home/madarog/.vscode/extensions/ms-python.vscode-pylance-2025.7.1/dist (index)
+2025-08-07 16:52:52.157 [info] (32490) BG: Indexing(4) started
+2025-08-07 16:52:52.339 [info] (32490) BG: scanned(4) 88 files over 1 exec env
+2025-08-07 16:52:52.870 [info] (32490) BG: indexed(4) 88 files over 1 exec env
+2025-08-07 16:52:52.883 [info] (32490) BG: Indexing finished(4).

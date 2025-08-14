@@ -1,0 +1,102 @@
+2025-08-01 23:55:31.227 [info] Starting Python Locator /home/madarog/.vscode/extensions/ms-python.python-2025.10.1-linux-x64/python-env-tools/bin/pet server
+2025-08-01 23:55:31.229 [info] Discovered manager: (Poetry) /usr/bin/poetry
+2025-08-01 23:55:31.306 [info] Discovered env: /bin/python
+2025-08-01 23:55:31.315 [info] Discovered env: /usr/bin/python
+2025-08-01 23:55:31.324 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2025-08-01 23:55:31.324 [info] Discovered env: /sbin/python
+2025-08-01 23:55:31.325 [info] Env ("/usr/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python"]) } and reported as Some(GlobalPaths)
+2025-08-01 23:55:31.325 [info] Discovered env: /usr/sbin/python
+2025-08-01 23:55:31.363 [info] Env ("/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python3"]) } and reported as Some(GlobalPaths)
+2025-08-01 23:55:31.364 [info] Discovered env: /sbin/python3
+2025-08-01 23:55:31.364 [info] Env ("/usr/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3"]) } and reported as Some(GlobalPaths)
+2025-08-01 23:55:31.364 [info] Discovered env: /usr/sbin/python3
+2025-08-01 23:55:31.403 [info] Env ("/sbin/python3.13") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3.13", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python3.13"]) } and reported as Some(GlobalPaths)
+2025-08-01 23:55:31.403 [info] Discovered env: /sbin/python3.13
+2025-08-01 23:55:31.403 [info] Env ("/usr/sbin/python3.13") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3.13", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3.13"]) } and reported as Some(GlobalPaths)
+2025-08-01 23:55:31.403 [info] Discovered env: /usr/sbin/python3.13
+2025-08-01 23:55:31.404 [info] Locator Conda took 76.396981ms
+2025-08-01 23:55:31.404 [info] Locator Homebrew took 127.305µs
+2025-08-01 23:55:31.404 [info] Locator LinuxGlobal took 114.753661ms
+2025-08-01 23:55:31.404 [info] Locator PipEnv took 111.82µs
+2025-08-01 23:55:31.404 [info] Locator Pixi took 33.585µs
+2025-08-01 23:55:31.404 [info] Locator Poetry took 754.712µs
+2025-08-01 23:55:31.404 [info] Locator PyEnv took 1.046327ms
+2025-08-01 23:55:31.404 [info] Locator Venv took 291.284µs
+2025-08-01 23:55:31.404 [info] Locator VirtualEnv took 196.495µs
+2025-08-01 23:55:31.404 [info] Locator VirtualEnvWrapper took 62.468µs
+2025-08-01 23:55:31.404 [info] Locator GlobalVirtualEnvs took 229.283µs
+2025-08-01 23:55:31.404 [info] Locator Locators took 115.529505ms
+2025-08-01 23:55:31.404 [info] Locator Path took 204.253495ms
+2025-08-01 23:55:31.404 [info] Locator Workspaces took 1.573µs
+2025-08-01 23:55:31.404 [info] Refresh completed in 204ms
+2025-08-01 23:55:31.419 [info] Resolved Python Environment /bin/python
+2025-08-02 00:04:10.920 [info] Starting Python Locator /home/madarog/.vscode/extensions/ms-python.python-2025.10.1-linux-x64/python-env-tools/bin/pet server
+2025-08-02 00:04:10.925 [info] Discovered manager: (Poetry) /usr/bin/poetry
+2025-08-02 00:04:11.376 [info] Discovered env: /bin/python
+2025-08-02 00:04:11.381 [info] Discovered env: /usr/bin/python
+2025-08-02 00:04:11.381 [info] Resolved Python Environment /bin/python
+2025-08-02 00:04:11.382 [info] Env ("/usr/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:04:11.382 [info] Discovered env: /usr/sbin/python
+2025-08-02 00:04:11.382 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:04:11.382 [info] Discovered env: /sbin/python
+2025-08-02 00:04:11.383 [info] Env ("/usr/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:04:11.383 [info] Discovered env: /usr/sbin/python3
+2025-08-02 00:04:11.383 [info] Env ("/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python3"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:04:11.383 [info] Discovered env: /sbin/python3
+2025-08-02 00:04:11.383 [info] Env ("/usr/sbin/python3.13") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3.13", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3.13"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:04:11.383 [info] Discovered env: /usr/sbin/python3.13
+2025-08-02 00:04:11.383 [info] Env ("/sbin/python3.13") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3.13", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python3.13"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:04:11.383 [info] Discovered env: /sbin/python3.13
+2025-08-02 00:04:11.383 [info] Locator Conda took 138.140259ms
+2025-08-02 00:04:11.383 [info] Locator Homebrew took 128.26µs
+2025-08-02 00:04:11.383 [info] Locator LinuxGlobal took 133.66656ms
+2025-08-02 00:04:11.383 [info] Locator PipEnv took 22.937µs
+2025-08-02 00:04:11.383 [info] Locator Pixi took 17.824µs
+2025-08-02 00:04:11.383 [info] Locator Poetry took 492.33µs
+2025-08-02 00:04:11.383 [info] Locator PyEnv took 169.527µs
+2025-08-02 00:04:11.383 [info] Locator Venv took 24.788µs
+2025-08-02 00:04:11.383 [info] Locator VirtualEnv took 46.28µs
+2025-08-02 00:04:11.383 [info] Locator VirtualEnvWrapper took 118.958µs
+2025-08-02 00:04:11.383 [info] Locator GlobalVirtualEnvs took 147.998µs
+2025-08-02 00:04:11.383 [info] Locator Locators took 138.356916ms
+2025-08-02 00:04:11.383 [info] Locator Path took 192.537033ms
+2025-08-02 00:04:11.384 [info] Locator Workspaces took 372.334µs
+2025-08-02 00:04:11.384 [info] Refresh completed in 192ms
+2025-08-02 00:04:11.407 [info] Resolved Python Environment /usr/bin/python
+2025-08-02 00:08:09.168 [info] Resolved Python Environment /usr/bin/python
+2025-08-02 00:08:51.918 [info] Resolved Python Environment /usr/bin/python
+2025-08-02 00:18:34.881 [info] Resolved Python Environment /usr/bin/python
+2025-08-02 00:19:13.459 [info] Resolved Python Environment /usr/bin/python
+2025-08-02 00:20:11.213 [info] Starting Python Locator /home/madarog/.vscode/extensions/ms-python.python-2025.10.1-linux-x64/python-env-tools/bin/pet server
+2025-08-02 00:20:11.214 [info] Discovered manager: (Poetry) /usr/bin/poetry
+2025-08-02 00:20:11.322 [info] Discovered env: /bin/python
+2025-08-02 00:20:11.325 [info] Discovered env: /usr/bin/python
+2025-08-02 00:20:11.325 [info] Env ("/usr/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:20:11.326 [info] Discovered env: /usr/sbin/python
+2025-08-02 00:20:11.340 [info] Resolved Python Environment /bin/python
+2025-08-02 00:20:11.348 [info] Env ("/sbin/python") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:20:11.349 [info] Discovered env: /sbin/python
+2025-08-02 00:20:11.352 [info] Env ("/usr/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:20:11.352 [info] Discovered env: /usr/sbin/python3
+2025-08-02 00:20:11.374 [info] Env ("/sbin/python3") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python3"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:20:11.374 [info] Discovered env: /sbin/python3
+2025-08-02 00:20:11.376 [info] Env ("/usr/sbin/python3.13") in Path resolved as ResolvedPythonEnv { executable: "/usr/sbin/python3.13", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/usr/sbin/python3.13"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:20:11.376 [info] Discovered env: /usr/sbin/python3.13
+2025-08-02 00:20:11.384 [info] Env ("/sbin/python3.13") in Path resolved as ResolvedPythonEnv { executable: "/sbin/python3.13", prefix: "/usr", version: "3.13.5.final.0", is64_bit: true, symlinks: Some(["/sbin/python3.13"]) } and reported as Some(GlobalPaths)
+2025-08-02 00:20:11.385 [info] Discovered env: /sbin/python3.13
+2025-08-02 00:20:11.385 [info] Locator Conda took 139.853476ms
+2025-08-02 00:20:11.385 [info] Locator Homebrew took 148.94µs
+2025-08-02 00:20:11.385 [info] Locator LinuxGlobal took 134.093231ms
+2025-08-02 00:20:11.385 [info] Locator PipEnv took 18.131µs
+2025-08-02 00:20:11.385 [info] Locator Pixi took 86.045µs
+2025-08-02 00:20:11.385 [info] Locator Poetry took 230.848µs
+2025-08-02 00:20:11.385 [info] Locator PyEnv took 506.429µs
+2025-08-02 00:20:11.385 [info] Locator Venv took 19.786µs
+2025-08-02 00:20:11.385 [info] Locator VirtualEnv took 72.202µs
+2025-08-02 00:20:11.385 [info] Locator VirtualEnvWrapper took 14.986µs
+2025-08-02 00:20:11.385 [info] Locator GlobalVirtualEnvs took 39.952µs
+2025-08-02 00:20:11.385 [info] Locator Locators took 140.125325ms
+2025-08-02 00:20:11.385 [info] Locator Path took 199.314708ms
+2025-08-02 00:20:11.385 [info] Locator Workspaces took 582.802µs
+2025-08-02 00:20:11.385 [info] Refresh completed in 199ms
+2025-08-02 00:20:11.408 [info] Resolved Python Environment /usr/bin/python
